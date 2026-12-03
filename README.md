@@ -11,7 +11,7 @@ The dashboard provides insights into restaurant distribution, customer ratings, 
 ## 📊 Dashboard Preview
 
 The dashboard provides an interactive overview of Zomato restaurant data with multiple visualizations and filters.
-
+![Dashboard Preview](Screenshot%202026-11-29%20211630.png)
 ## 🎯 Key Performance Indicators (KPIs)
 
 The dashboard highlights the following key metrics:
